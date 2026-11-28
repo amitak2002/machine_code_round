@@ -1,0 +1,19 @@
+.button-add-todo {
+  padding : 10px 20px;
+
+}
+.input-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:20px;
+}
+.input-text {
+  padding: 5px 15px;
+}
+.todo-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:20px;
+}
