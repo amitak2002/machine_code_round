@@ -1,0 +1,17 @@
+.container-prod {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.prod-card {
+  border: 2px solid black;
+  padding: 12px;
+  margin: 8px;
+
+}
+
+.input-field {
+  padding: 20px 20px;
+  font-size: 28px;
+}
