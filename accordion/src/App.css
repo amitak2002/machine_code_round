@@ -1,0 +1,22 @@
+.main-div {
+  background-color: red;
+  height : 100vh;
+  width : "100%";
+}
+
+
+.accordion-main-div {
+  width:"100%";
+  border: 1px solid black;
+  background-color: red;
+}
+
+.accordion-main-div:hover{
+  cursor: pointer;
+}
+
+
+.accordion-content{
+  border: 1px solid black;
+  
+}
