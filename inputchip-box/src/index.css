@@ -1,0 +1,51 @@
+.main-container {
+
+}
+
+.inputcontainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4%;
+  gap: 30px;
+}
+
+.input-field {
+  padding: 15px 30px;
+
+  font-size: 25px;
+}
+
+.input-chip-box {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border: 1px solid #2a9d8f;
+  border-radius: 999px;
+  background-color: aquamarine;
+  color: #1d3557;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  gap:30px;
+}
+
+.input-chip-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.input-chip-box h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+
+}
+
+.chip-main-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4%;
+  gap: 12px;
+}
